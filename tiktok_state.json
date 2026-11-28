@@ -694,6 +694,23 @@
       "scenes": [],
       "at": "2026-11-27T17:40:38+00:00",
       "status": "produced"
+    },
+    {
+      "format": "funny",
+      "funny_file": "media/funny/Drunk guys takes out pizza slicer instead of keys then fell on the floor. [c-dqkLR6JEA].webm",
+      "funny_sha256": "ecba8b51afa67371309442d2c52695c0a7bb355331f07bac5f657fa961409a7b",
+      "reuse": true,
+      "fingerprint": "funny|ecba8b51afa67371309442d2c52695c0a7bb355331f07bac5f657fa961409a7b|curated:3b50d609bc8973f22339890069ca5607012c653a59609ae387a141a9081a6da1",
+      "output_name": "ringshift-tiktok-20261128-drunk-guys-takes-out-pizza-slice-ecba8b51-reuse3",
+      "output_sha256": "187fbace1fb526b186c749dc2b177eea1bd0ada8b4df5dbfd4232d1d8fa733ef",
+      "run_id": "46164964619",
+      "gameplay_source": "curated",
+      "gameplay_sha256": [
+        "3b50d609bc8973f22339890069ca5607012c653a59609ae387a141a9081a6da1"
+      ],
+      "scenes": [],
+      "at": "2026-11-28T16:25:17+00:00",
+      "status": "produced"
     }
   ],
   "failures": {},
@@ -705,7 +722,7 @@
     "c87f74fb500258a89b16ab961da2163d9be456488195f25a0668337649cccbaf": 2,
     "7fe04dcc8a282d3fd4ef45dd46c6f85bd4da94c8b5164232fe0c2f46bba00a16": 2,
     "38352907e5304f3bd4648058b666a7933145f8d21b60855e371b28c7de8ddd06": 2,
-    "3b50d609bc8973f22339890069ca5607012c653a59609ae387a141a9081a6da1": 1,
+    "3b50d609bc8973f22339890069ca5607012c653a59609ae387a141a9081a6da1": 2,
     "e9019f9d7bf6c515a21ee0806859471f6b8227c189531a52106106755ac311d8": 2,
     "f6f4260dd3f76c5f9a7259ee1f5f124c02baccabad1e89d59198d77d3aef020a": 2,
     "9e9fb1e2e78223db02d20b907c8506b1b7c9c30753b36585d08f31937bf86781": 1,
