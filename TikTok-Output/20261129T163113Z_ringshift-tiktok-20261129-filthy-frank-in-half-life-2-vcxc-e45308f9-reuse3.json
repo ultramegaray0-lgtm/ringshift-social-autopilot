@@ -1,0 +1,320 @@
+{
+  "schema": "ringshift-tiktok-video/1",
+  "status": "produced",
+  "format": "funny",
+  "format_reason": "no new funny clip; reusing Filthy Frank in Half-Life 2 [vcxCvOPZCAw].webm (use 3 of at most 3, at least 7 days after its last video, with different gameplay)",
+  "fingerprint": "funny|e45308f949b62ce649ccd7b0462582483da7e85e38eb232cfe855a19d2f21e52|curated:5bb3294a11aaffe0e025c398267b16c64ab48c5c4d4ca18dbdd7b24fa2f3c704,curated:67ae4241dca42e425e91eab9c93fa9d63aa3cd22c33bf97d20dcc6f9778adfcb,curated:9e9fb1e2e78223db02d20b907c8506b1b7c9c30753b36585d08f31937bf86781,curated:d144d58d8419b03a347bb7c05b30e6967fa8083d340e6a815e4200c68a1ec261",
+  "created_at": "2026-11-29T16:31:13+00:00",
+  "run_id": "46284364582",
+  "run_attempt": "1",
+  "funny": {
+    "file": "media/funny/Filthy Frank in Half-Life 2 [vcxCvOPZCAw].webm",
+    "sha256": "e45308f949b62ce649ccd7b0462582483da7e85e38eb232cfe855a19d2f21e52",
+    "reuse": {
+      "use": 3,
+      "previous": [
+        "ringshift-tiktok-20261104-filthy-frank-in-half-life-2-vcxc-e45308f9",
+        "ringshift-tiktok-20261117-filthy-frank-in-half-life-2-vcxc-e45308f9-reuse2"
+      ],
+      "avoid_scenes": [
+        "hard:10",
+        "hard:19",
+        "normal:24"
+      ],
+      "avoid_gameplay": [
+        "60ddc92809a44fdc2e33eb84f008d459c9fd80049351460ff2b695729415b00e",
+        "6ac10c2c0e79465f42675e3f0256136f10f00a194da83abae9cea4f6db6d4a56",
+        "c6893697aca792273a018eb7f94291abf60a3cef989620cfcd3382dd4c84b54e",
+        "f53319c53b6c113340bdd1300fe24e29614ba4116e20e4d623b2b7950dc3b3ec"
+      ]
+    },
+    "duration": 82.988,
+    "width": 1920,
+    "height": 1080,
+    "rotation": 0,
+    "bytes": 16020187,
+    "video_codec": "vp9",
+    "has_audio": true,
+    "audio_codec": "opus",
+    "audio_channels": 2,
+    "audio_rate": 48000
+  },
+  "gameplay": {
+    "source": "curated",
+    "fallback_reason": "live capture failed: no level could be captured from the game: hard:25: hard:25: video failed validation: pixel format is yuvj420p; use yuv420p; easy:6: easy:6: video failed validation: pixel format is yuvj420p; use yuv420p; normal:19: normal:19: video failed validation: pixel format is yuvj420p; use yuv420p; hard:4: ha",
+    "muted": true,
+    "looped": true,
+    "segments": [
+      {
+        "file": "media/gameplay/2026-10-09 16-11-18.mp4",
+        "sha256": "9e9fb1e2e78223db02d20b907c8506b1b7c9c30753b36585d08f31937bf86781",
+        "start": 0.0,
+        "duration": 44.05,
+        "source_size": [
+          1920,
+          1080
+        ],
+        "circle": {
+          "cx": 943.9,
+          "cy": 567.7,
+          "r": 476.81
+        },
+        "crop": {
+          "x": 438,
+          "y": 62,
+          "size": 1012,
+          "pad": 0
+        },
+        "bounds_method": "pixels",
+        "source": "curated",
+        "detection": {
+          "support": 0.993,
+          "frames_showing": 8,
+          "frames_sampled": 8
+        }
+      },
+      {
+        "file": "media/gameplay/2026-10-09 16-12-52.mp4",
+        "sha256": "d144d58d8419b03a347bb7c05b30e6967fa8083d340e6a815e4200c68a1ec261",
+        "start": 0.0,
+        "duration": 14.733,
+        "source_size": [
+          1920,
+          1080
+        ],
+        "circle": {
+          "cx": 943.99,
+          "cy": 567.56,
+          "r": 474.49
+        },
+        "crop": {
+          "x": 440,
+          "y": 64,
+          "size": 1006,
+          "pad": 0
+        },
+        "bounds_method": "pixels",
+        "source": "curated",
+        "detection": {
+          "support": 0.974,
+          "frames_showing": 8,
+          "frames_sampled": 8
+        }
+      },
+      {
+        "file": "media/gameplay/ringshift_blackhole_gameplay.mp4",
+        "sha256": "5bb3294a11aaffe0e025c398267b16c64ab48c5c4d4ca18dbdd7b24fa2f3c704",
+        "start": 0.0,
+        "duration": 9.167,
+        "source_size": [
+          1080,
+          1920
+        ],
+        "circle": {
+          "cx": 536.99,
+          "cy": 861.62,
+          "r": 416.68
+        },
+        "crop": {
+          "x": 94,
+          "y": 420,
+          "size": 884,
+          "pad": 0
+        },
+        "bounds_method": "pixels",
+        "source": "curated",
+        "detection": {
+          "support": 0.997,
+          "frames_showing": 8,
+          "frames_sampled": 8
+        }
+      },
+      {
+        "file": "media/gameplay/ringshift_hard5_gameplay.mp4",
+        "sha256": "67ae4241dca42e425e91eab9c93fa9d63aa3cd22c33bf97d20dcc6f9778adfcb",
+        "start": 0.0,
+        "duration": 8.0,
+        "source_size": [
+          1080,
+          1920
+        ],
+        "circle": {
+          "cx": 537.08,
+          "cy": 861.77,
+          "r": 416.47
+        },
+        "crop": {
+          "x": 96,
+          "y": 420,
+          "size": 884,
+          "pad": 0
+        },
+        "bounds_method": "pixels",
+        "source": "curated",
+        "detection": {
+          "support": 0.993,
+          "frames_showing": 8,
+          "frames_sampled": 8
+        }
+      }
+    ],
+    "report": [
+      {
+        "outcome": "live capture failed",
+        "why": "no level could be captured from the game: hard:25: hard:25: video failed validation: pixel format is yuvj420p; use yuv420p; easy:6: easy:6: video failed validation: pixel format is yuvj420p; use yuv420p; normal:19: normal:19: video failed validation: pixel format is yuvj420p; use yuv420p; hard:4: ha"
+      },
+      {
+        "file": "media/gameplay/2026-10-09 16-06-46.mp4",
+        "outcome": "skipped",
+        "why": "only 1.6s long"
+      },
+      {
+        "file": "media/gameplay/2026-10-09 16-11-18.mp4",
+        "outcome": "used",
+        "why": "44.0s, board r=477px"
+      },
+      {
+        "file": "media/gameplay/2026-10-09 16-12-52.mp4",
+        "outcome": "used",
+        "why": "14.7s, board r=474px"
+      },
+      {
+        "file": "media/gameplay/ringshift_blackhole_gameplay.mp4",
+        "outcome": "used",
+        "why": "9.2s, board r=417px"
+      },
+      {
+        "file": "media/gameplay/ringshift_hard5_gameplay.mp4",
+        "outcome": "used",
+        "why": "8.0s, board r=416px"
+      }
+    ]
+  },
+  "audio_policy": "only the funny clip's own audio track is mapped; gameplay audio is never mapped; no music",
+  "layout": {
+    "format": "funny",
+    "width": 1080,
+    "height": 1920,
+    "scale": 1.0,
+    "safe": {
+      "left": 60,
+      "top": 150,
+      "right": 950,
+      "bottom": 1520
+    },
+    "top": {
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 608
+    },
+    "panel": {
+      "x": 0,
+      "y": 608,
+      "w": 1080,
+      "h": 1312
+    },
+    "cta": {
+      "x": 160,
+      "y": 620,
+      "w": 760,
+      "h": 112
+    },
+    "board": {
+      "x": 152,
+      "y": 744,
+      "size": 776
+    }
+  },
+  "cta": {
+    "lines": [
+      "PLAY THE DEMO",
+      "LINK IN BIO"
+    ],
+    "box": {
+      "x": 160,
+      "y": 620,
+      "w": 760,
+      "h": 112
+    },
+    "font": "DejaVuSans-Bold.ttf",
+    "note": "no URL in the video; the demo link is whatever is in the profile bio"
+  },
+  "hook": null,
+  "caption_suggestion": "Meanwhile, in Ringshift: rotate the rings until every beam lights its lock. Play the demo (link in bio). #ringshift #puzzlegame #indiegame #gamedev #brainteaser",
+  "publishing": {
+    "mode": "manual",
+    "note": "Download the artifact and upload it in the TikTok app. Nothing was posted."
+  },
+  "output": {
+    "file": "ringshift-tiktok-20261129-filthy-frank-in-half-life-2-vcxc-e45308f9-reuse3.mp4",
+    "sha256": "36f19ddb2691029a1f14ec9a0ff14ccf4de44c2d224c7142a75fbcf8a0709c46",
+    "bytes": 32654845,
+    "width": 1080,
+    "height": 1920,
+    "duration": 83.0,
+    "fps": 30,
+    "video_codec": "h264",
+    "audio_tracks": 1,
+    "audio_codec": "aac"
+  },
+  "validation": {
+    "ok": true,
+    "checks": {
+      "media": {
+        "ok": true,
+        "detail": "H.264 yuv420p, decodes, picture has contrast and motion"
+      },
+      "resolution": {
+        "ok": true,
+        "detail": "1080x1920 (expected 1080x1920)"
+      },
+      "duration": {
+        "ok": true,
+        "detail": "83.00s (funny clip 82.99s)"
+      },
+      "full_decode": {
+        "ok": true,
+        "detail": "every frame and audio packet decodes"
+      },
+      "audio_tracks": {
+        "ok": true,
+        "detail": "1 audio track(s); expected 1 (the funny clip's own, nothing else)"
+      },
+      "audio_is_funny_clip": {
+        "ok": true,
+        "detail": "correlation 0.999, residual 0.040, gain 0.99",
+        "correlation": 0.9992,
+        "residual": 0.0401,
+        "gain": 0.989,
+        "lag_ms": 7.0
+      },
+      "layout": {
+        "ok": true,
+        "detail": "cards and board inside TikTok's safe area, cards clear of the board"
+      },
+      "cta_text_fits": {
+        "ok": true,
+        "detail": "both lines fit inside the card"
+      },
+      "cta_visible": {
+        "ok": true,
+        "detail": "letters 211/255 on a 8/255 panel (contrast 203)",
+        "text_level": 210.8,
+        "panel_level": 7.6,
+        "contrast": 203.2
+      },
+      "board_visible": {
+        "ok": true,
+        "detail": "board circle 727px wide (94% of its area), 6/6 frames, fully visible, margin 24px",
+        "diameter_px": 727,
+        "diameter_share_of_width": 0.673,
+        "fills_board_area": 0.937,
+        "edge_margin_px": 24.0,
+        "frames_showing": 6,
+        "frames_sampled": 6,
+        "rim_support": 0.967
+      }
+    }
+  }
+}
